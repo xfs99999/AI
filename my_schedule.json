@@ -1,0 +1,62 @@
+[
+  {
+    "name": "高等数学",
+    "time": "周一 8:00-9:40",
+    "location": "教学楼A101",
+    "teacher": ""
+  },
+  {
+    "name": "线性代数",
+    "time": "周一 10:00-11:40",
+    "location": "教学楼A101",
+    "teacher": ""
+  },
+  {
+    "name": "大学英语",
+    "time": "周二 8:00-9:40",
+    "location": "外语楼B203",
+    "teacher": ""
+  },
+  {
+    "name": "计算机基础",
+    "time": "周二 14:00-15:40",
+    "location": "机房C301",
+    "teacher": ""
+  },
+  {
+    "name": "体育",
+    "time": "周三 8:00-9:40",
+    "location": "体育馆",
+    "teacher": ""
+  },
+  {
+    "name": "思想政治",
+    "time": "周三 10:00-11:40",
+    "location": "教学楼D205",
+    "teacher": ""
+  },
+  {
+    "name": "大学物理",
+    "time": "周四 8:00-9:40",
+    "location": "理科楼E102",
+    "teacher": ""
+  },
+  {
+    "name": "物理实验",
+    "time": "周四 14:00-17:00",
+    "location": "实验楼F301",
+    "teacher": ""
+  },
+  {
+    "name": "英语听说",
+    "time": "周五 8:00-9:40",
+    "location": "语音室B205",
+    "teacher": ""
+  },
+  {
+    "name": "选修课程",
+    "time": "周五 14:00-15:40",
+    "location": "教学楼A203",
+    "teacher": ""
+  }
+]
